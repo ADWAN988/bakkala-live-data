@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "batch_id": "BR-20261221-080049-73B553",
-  "published_at": "2026-12-21T08:00:49Z",
-  "timestamp": "2026-12-21T08:00:49Z",
+  "batch_id": "BR-20261221-081049-31E9AB",
+  "published_at": "2026-12-21T08:10:49Z",
+  "timestamp": "2026-12-21T08:10:49Z",
   "exchange_rate_new": 153.0,
   "exchange_rate_old": 15300,
   "exchange_rate": {
