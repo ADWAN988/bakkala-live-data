@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "batch_id": "BR-20261223-062448-C4E000-REV",
-  "published_at": "2026-12-23T15:02:44Z",
-  "timestamp": "2026-12-23T15:02:44Z",
+  "batch_id": "BR-20261223-150354-9CCF6E",
+  "published_at": "2026-12-23T15:03:54Z",
+  "timestamp": "2026-12-23T15:03:54Z",
   "exchange_rate_new": 145.0,
   "exchange_rate_old": 14500,
   "exchange_rate": {
@@ -3456,7 +3456,7 @@
     {
       "id": "739",
       "sku_id": "SKU-D2124C35E7",
-      "name": "شعيرية دولاهم 10*1كغ",
+      "name": "شعيرية دولامي 10*1كغ",
       "company": "",
       "category": "حبوب وبقوليات",
       "unit": "carton",
